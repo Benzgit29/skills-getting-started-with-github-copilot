@@ -1,0 +1,45 @@
+{
+  "project": {
+    "name": "SS Alpha Quant Trading Bot V1",
+    "owner": "Syazwan Saufi",
+    "mission": "Develop a fully automated quantitative trading system using Python, BBMA Oma Ally strategies, and machine learning.",
+    "start_date": "2026-12-30",
+    "target_completion": "2027-12-29"
+  },
+
+  "trading_boundaries": {
+    "initial_capital": 1000,
+    "currency": "MYR",
+    "risk_per_trade": 0.01,
+    "maximum_daily_loss": 0.05,
+    "leverage_allowed": false,
+    "short_selling_allowed": false,
+    "trading_mode": "PAPER",
+    "shariah_compliant_only": true
+  },
+
+  "strategies": {
+    "strategy_a": [
+      "Extreme",
+      "MHV",
+      "CSAK",
+      "Reentry"
+    ],
+    "strategy_b": [
+      "CSM",
+      "Momentum",
+      "Reentry"
+    ]
+  },
+
+  "success_criteria": {
+    "indicators_verified": false,
+    "strategies_implemented": false,
+    "backtesting_completed": false,
+    "machine_learning_evaluated": false,
+    "paper_trading_validated": false,
+    "risk_management_verified": false,
+    "shariah_compliance_verified": false
+  }
+}
+
